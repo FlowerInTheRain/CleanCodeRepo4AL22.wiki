@@ -1,4 +1,4 @@
-# Project Purpose
+# Project Educational Purpose
 
 1.  Our aim was to create a multiple modules SpringBoot app using the strength of Maven to manage the dependencies, testing, code analysis and packaging of the app.
 
