@@ -17,7 +17,9 @@ Example :
 >* If I want to use the client package of CleanCodeDB into CleanCode (because I don't want to pair my app with a client that doesn't get packaged with the APP it works with (dup issues if we set the client in the CleanCodeApp, if I create another toplevel app I'll need another client). 
 >* All I need to do is to add it's dependency and it's version SNAPSHOT (or not SNAPSHOT if released) to use it.
 
-# Project Specs :
+# Project Specs 
+
+> H2 Embedded DB. No need to setUp any file, connection to external DB. Just run the app and have fun.
 
 > Agile Methodology, Sprint usage with Jira.
 
