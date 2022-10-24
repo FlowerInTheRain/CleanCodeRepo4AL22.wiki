@@ -1,1 +1,1 @@
-test
+First, visit the installation page
