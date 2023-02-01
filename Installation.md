@@ -16,6 +16,8 @@ GitHub VCS
 SonarQube https://www.sonarqube.org/downloads/ 
 > Download free version, extract folder, run startSonar.bat in bin/{YourOs}/startSonar.bat)
 
+# Instructions 
+
 * Clone the repo in any directory
 * Open the project with Intellij (community or ultimate)
 * Run maven goal clean-
