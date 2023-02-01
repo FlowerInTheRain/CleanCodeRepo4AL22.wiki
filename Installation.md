@@ -11,9 +11,6 @@ Java 19
 GitHub VCS 
 > Collaborative work/reviews
 
-Download the conf required repository
-> https://github.com/Sid-Athos/clean-code-conf/ instructions in the README
-
 ### _Optional_
 
 SonarQube https://www.sonarqube.org/downloads/ 
