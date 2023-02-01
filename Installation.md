@@ -20,7 +20,7 @@ SonarQube https://www.sonarqube.org/downloads/
 
 * Clone the repo in any directory
 * Open the project with Intellij (community or ultimate)
-* Run maven goal clean-
+* Run maven goal clean-install
 
 ![image](https://user-images.githubusercontent.com/39587466/216065724-ca7f2fd1-80dd-4b8e-951e-a4bb904fc3fb.png)
 * Copy launch task settings (screenshot below)
