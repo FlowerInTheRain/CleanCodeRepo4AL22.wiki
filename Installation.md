@@ -26,6 +26,8 @@ SonarQube https://www.sonarqube.org/downloads/
 * Copy launch task settings (screenshot below)
 * Run the application
 
+! Database will be populated using data.sql
+
 ***
 
 # Spring Application Config
