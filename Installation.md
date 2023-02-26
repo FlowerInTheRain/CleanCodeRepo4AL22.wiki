@@ -50,6 +50,11 @@ SonarQube https://www.sonarqube.org/downloads/
 
 ![image](https://user-images.githubusercontent.com/39587466/221401722-edcebbc7-957d-4573-9f5a-40983ce5d0de.png)
 
+Additional possible settings 
+
+![image](https://user-images.githubusercontent.com/39587466/221402003-e22e7be8-1ad3-4faf-92ba-391e5b02d62e.png)
+
+
 * Run mvn clean install soner:sonar to launch the coverage report.
 
 * Go to localhost:9000 (sonar local base url), you'll see the result of the sonar analysis. Code smells, coverage, security issues and so on.
