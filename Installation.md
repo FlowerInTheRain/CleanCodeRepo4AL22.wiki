@@ -54,6 +54,8 @@ SonarQube https://www.sonarqube.org/downloads/
 
 * Go to localhost:9000 (sonar local base url), you'll see the result of the sonar analysis. Code smells, coverage, security issues and so on.
 
+![image](https://user-images.githubusercontent.com/39587466/221401883-1528a5cd-0d2f-4a7f-97e9-0b80e9d27d9b.png)
+
 
 ***
 
