@@ -1,4 +1,8 @@
-# Project Educational Purpose
+# Shitpost purpose 
+
+[DUDUDUDUEL](https://www.youtube.com/watch?v=4yGDHXN8xRs&ab_channel=Drututt)
+
+# Educational Purpose
 
 1.  Our aim was to create a multiple modules SpringBoot app using the strength of Maven to manage the dependencies, testing, code analysis and packaging of the app.
 
