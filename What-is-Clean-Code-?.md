@@ -23,6 +23,9 @@ Example :
 
 > Agile Methodology, Sprint usage with Jira.
 
+![image](https://user-images.githubusercontent.com/39587466/221402198-5b7c4626-4dc9-41e2-b2ba-4eca257fd889.png)
+
+
 > Constant 80% Code Coverage minimum (UT done using JUNIT and Mockito).
 
 > SwaggerUI / SwaggerDoc for simple API testing.
@@ -34,5 +37,3 @@ Example :
 > PairProgramming
 
 > Conception + Mutual review > Trial and Error
-
-> RestAPI testing and documentation using Swagger
