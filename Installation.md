@@ -42,7 +42,7 @@ SonarQube https://www.sonarqube.org/downloads/
 
 [CleanCodeSwagger](https://clean-code.azurewebsites.net/api/swagger-ui/)
 
-* If you have sonar installed, create a project in it 
+# If you have sonar installed, create a project in it 
 
 ![image](https://user-images.githubusercontent.com/39587466/221401682-bb46c34e-e235-4b1d-bde8-bd685e4b7254.png)
 
