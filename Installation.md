@@ -5,7 +5,7 @@ IntellijUltimate makes life easier for embedded maven usage and launching app lo
 Maven ^3.6 
 > Easily installable with Chocolatey
 
-Java 19
+Java 17
 > Downloadable from Intellij Ultimate
 
 GitHub VCS 
@@ -26,13 +26,33 @@ SonarQube https://www.sonarqube.org/downloads/
 * Copy launch task settings (screenshot below)
 * Run the application
 
-! Database will be populated using data.sql
+! Database will be populated using data.sql as it is an embedded db
 
 ***
 
 # Spring Application Config
 
 ![image](https://user-images.githubusercontent.com/39587466/197442048-8cddde36-1875-4d25-b88d-3f299ffe09f9.png)
+
+
+# You can also run the jar with all it's dependencies. After clean install, at root folder, you'll find a "Target" directory, run 
+"java -jar ./target/CleanCodeApp.jar" for local run.
+
+# You can test the application using the azure app service on this link :
+
+[CleanCodeSwagger](https://clean-code.azurewebsites.net/api/swagger-ui/)
+
+* If you have sonar installed, create a project in it 
+
+![image](https://user-images.githubusercontent.com/39587466/221401682-bb46c34e-e235-4b1d-bde8-bd685e4b7254.png)
+
+* Once project created, add those settings to your root pom.xml
+
+![image](https://user-images.githubusercontent.com/39587466/221401722-edcebbc7-957d-4573-9f5a-40983ce5d0de.png)
+
+* Run mvn clean install soner:sonar to launch the coverage report.
+
+* Go to localhost:9000 (sonar local base url), you'll see the result of the sonar analysis. Code smells, coverage, security issues and so on.
 
 
 ***
