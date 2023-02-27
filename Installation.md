@@ -35,8 +35,9 @@ SonarQube https://www.sonarqube.org/downloads/
 ![image](https://user-images.githubusercontent.com/39587466/197442048-8cddde36-1875-4d25-b88d-3f299ffe09f9.png)
 
 
-# You can also run the jar with all it's dependencies. After clean install, at root folder, you'll find a "Target" directory, run 
-"java -jar ./target/CleanCodeApp.jar" for local run.
+# How to use the app 
+
+* After clean install, at root folder, you'll find a "Target" directory, run "java -jar ./target/CleanCodeApp.jar" from project root directory for local run.
 
 * You'll find the swagger ui at htt://localhost:8090/api/swagger-ui/, and the embedded db h2-console at htt://localhost:8090/api/h2-console/, we didn't put any special credentials (user is "sa")
 
