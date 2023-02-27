@@ -38,9 +38,9 @@ SonarQube https://www.sonarqube.org/downloads/
 # You can also run the jar with all it's dependencies. After clean install, at root folder, you'll find a "Target" directory, run 
 "java -jar ./target/CleanCodeApp.jar" for local run.
 
-# You can test the application using the azure app service on this link :
+* You'll find the swagger ui at htt://localhost:8090/api/swagger-ui/, and the embedded db h2-console at htt://localhost:8090/api/h2-console/, we didn't put any special credentials (user is "sa")
 
-[CleanCodeSwagger](https://clean-code.azurewebsites.net/api/swagger-ui/)
+* You can also test the applicatin on [Azure](https://clean-code.azurewebsites.net/api/swagger-ui/)
 
 # If you have sonar installed, create a project in it 
 
@@ -50,9 +50,7 @@ SonarQube https://www.sonarqube.org/downloads/
 
 ![image](https://user-images.githubusercontent.com/39587466/221401722-edcebbc7-957d-4573-9f5a-40983ce5d0de.png)
 
-* You'll find the swagger ui at htt://localhost:8090/api/swagger-ui/, and the embedded db h2-console at htt://localhost:8090/api/h2-console/, we didn't put any special credentials (user is "sa")
 
-* You can also test the applicatin on [Azure](https://clean-code.azurewebsites.net/api/swagger-ui/)
 
 Additional possible settings 
 
