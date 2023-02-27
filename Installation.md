@@ -50,6 +50,10 @@ SonarQube https://www.sonarqube.org/downloads/
 
 ![image](https://user-images.githubusercontent.com/39587466/221401722-edcebbc7-957d-4573-9f5a-40983ce5d0de.png)
 
+* You'll find the swagger ui at htt://localhost:8090/api/swagger-ui/, and the embedded db h2-console at htt://localhost:8090/api/h2-console/, we didn't put any special credentials (user is "sa")
+
+* You can also test the applicatin on [Azure](https://clean-code.azurewebsites.net/api/swagger-ui/)
+
 Additional possible settings 
 
 ![image](https://user-images.githubusercontent.com/39587466/221402003-e22e7be8-1ad3-4faf-92ba-391e5b02d62e.png)
